@@ -1,0 +1,43 @@
+.filter {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.filter h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-direction: column; /* يخليهم عمود */
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-buttons button {
+  width: 200px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease; /* علشان التأثير يبقى ناعم */
+}
+
+.filter-buttons button:hover {
+  background: #0056b3;
+  color: #ffdd57; /* ✅ يغير لون النص عند الـ hover */
+}
+
+.filter.dark .filter-buttons button {
+  background: #444;
+  color: #fff;
+}
+
+.filter.dark .filter-buttons button:hover {
+  background: #666;
+  color: #ffd700; /* ✅ لون ذهبي عند hover في الـ dark mode */
+}

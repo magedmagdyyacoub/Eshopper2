@@ -1,0 +1,30 @@
+.sidebar-dark {
+  background-color: #0000;
+  color: #f1f1f1;
+}
+
+.sidebar-dark a.nav-link {
+  color: #f1f1f1;
+}
+
+.sidebar-dark a.nav-link.active {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.sidebar-dark h5 {
+  color: #f1f1f1;
+}
+/* Hover effect for sidebar links in dark mode */
+.sidebar-dark a.nav-link:hover {
+  background-color: #495057; /* غامق شويه */
+  color: #fff;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Active link hover (لو الرابط مفعل) */
+.sidebar-dark a.nav-link.active:hover {
+  background-color: #212529; /* أغمق من الخلفية الأساسية للـ active */
+  color: #fff;
+}

@@ -1,0 +1,70 @@
+.auth-form {
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.auth-page.dark .auth-form {
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-password {
+  color: #007bff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.facebook-btn {
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.facebook-btn:hover {
+  background-color: #145dbf;
+}
+
+.google-btn {
+  background-color: #db4437;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.google-btn:hover {
+  background-color: #b33c2c;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.link-btn {
+  color: #007bff;
+  cursor: pointer;
+}

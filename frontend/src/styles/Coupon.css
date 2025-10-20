@@ -1,0 +1,33 @@
+.coupon {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: 20px 0;
+}
+
+.coupon-input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.coupon-button {
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.coupon-button:hover {
+  background-color: #d9363e;
+}
+
+.coupon-message {
+  font-size: 0.9rem;
+  color: green;
+}

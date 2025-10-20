@@ -1,0 +1,62 @@
+.footer {
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+.footer.dark {
+  background-color: #0000;
+  color: #fff;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo h1 {
+  font-size: 2rem;
+}
+
+.footer-logo .highlight {
+  color: #ff4d4f;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 5px 0;
+}
+
+.footer-newsletter input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.footer-newsletter button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-newsletter button:hover {
+  background-color: #d9363e;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.9rem;
+}
