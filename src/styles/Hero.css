@@ -1,0 +1,81 @@
+.hero-section {
+  background-size: contain; /* الصورة تظهر كاملة */
+  background-position: right center; /* الصورة مثبتة على اليمين */
+  background-repeat: no-repeat;
+  min-height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* النص دايمًا على الشمال */
+  padding: 0 50px;
+}
+
+/* النص والزر */
+.hero-overlay {
+
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  text-align: left; /* النص ثابت شمال حتى في العربي */
+}
+
+.hero-text {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #d9363e;
+}
+
+/* ثيم فاتح */
+.hero-section.light .hero-text {
+  color: #222;
+}
+
+.hero-section.light .hero-overlay {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.hero-section.light .hero-button {
+  background-color: #007bff;
+}
+
+.hero-section.light .hero-button:hover {
+  background-color: #0056b3;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  .hero-section {
+    background-size: 50%; /* تصغير إضافي للصورة */
+    background-position: right bottom; /* تفضل في اليمين */
+  }
+
+  .hero-text {
+    font-size: 1.8rem;
+  }
+
+  .hero-button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .hero-overlay {
+    max-width: 90%;
+    padding: 15px;
+  }
+}
